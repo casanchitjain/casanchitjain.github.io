@@ -71,6 +71,24 @@ redirect_from:
 </details>
 
 <details class="research-section" markdown="1">
+<summary>Workshops & Certifications</summary>
+
+<ol class="timeline">
+  <li><span class="timeline__date">Dec 2026</span><span class="timeline__body"><strong>Faculty Success Toolkit: Faculty Development Workshop</strong><br>Ahmedabad University</span></li>
+  <li><span class="timeline__date">Jul 2026</span><span class="timeline__body"><strong>Fundamentals of Case Teaching (online)</strong><br>Harvard Business Impact</span></li>
+  <li><span class="timeline__date">May 2026</span><span class="timeline__body"><strong>Participant-Centered Learning Workshop for Doctoral Students</strong><br>Harvard Business Impact</span></li>
+  <li><span class="timeline__date">Jan 2026</span><span class="timeline__body"><strong>Scholarship in the AI Age</strong><br>Centre for Software &amp; IT Management, IIM Bangalore</span></li>
+  <li><span class="timeline__date">May 2025</span><span class="timeline__body"><strong>AI Bootcamp for Business Managers</strong><br>Centre for Software &amp; IT Management, IIM Bangalore</span></li>
+  <li><span class="timeline__date">Jan 2025</span><span class="timeline__body"><strong>Doctoral Consortium on Teaching 2025</strong><br>Centre for Teaching &amp; Learning, IIM Bangalore</span></li>
+  <li><span class="timeline__date">Jul 2023</span><span class="timeline__body"><strong>Data Visualization and Storytelling</strong><br>Data Centre and Analytics Lab &amp; Analytics Society of India, IIM Bangalore</span></li>
+  <li><span class="timeline__date">Jun 2020</span><span class="timeline__body"><strong>UGC-NET: JRF &amp; Assistant Professor (99.89 percentile)</strong><br>University Grants Commission</span></li>
+  <li><span class="timeline__date">Apr 2019</span><span class="timeline__body"><strong>Microsoft Office Specialist: Excel 2016</strong><br>Microsoft</span></li>
+  <li><span class="timeline__date">2019–21</span><span class="timeline__body"><strong>NISM VA (Mutual Fund Distributors), X-A and X-B (Investment Adviser)</strong><br>National Institute of Securities Markets</span></li>
+</ol>
+
+</details>
+
+<details class="research-section" markdown="1">
 <summary>Skills</summary>
 - **Programming:** R, Python, LaTeX
 - **Datasets:** CRSP, Compustat, CMIE Prowess, PRIME Mutual Funds, Morningstar, Bloomberg
