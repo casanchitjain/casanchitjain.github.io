@@ -52,7 +52,7 @@ redirect_from:
 
 <details class="research-section" markdown="1">
 <summary>Professional Service</summary>
-- Discussant: RSFE 2025
+- Discussant: IMRC 2026; RSFE 2026, 2025
 - Conference Reviewer: ICGS Conference 2024
 - Case Reviewer: Asian Journal of Management Cases (Nov 2026)
 - Faculty Mentor, Capstone Projects (2026–27, ongoing), Amrut Mody School of Management, Ahmedabad University:
