@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "Sanchit Jain"
+seo_title: 'Sanchit Jain, PhD (IIM Bangalore), CA \| Finance Professor and Corporate Trainer'
 layout: home
 tagline: "Assistant Professor of Finance, Ahmedabad University.<br>PhD, IIM Bangalore. Chartered Accountant."
 redirect_from:

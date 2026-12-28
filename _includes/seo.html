@@ -6,7 +6,9 @@
 {% endif %}
 {% assign seo_url = seo_url | default: site.github.url %}
 
-{% if page.title %}
+{% if page.seo_title %}
+  {% assign seo_title = page.seo_title %}
+{% elsif page.title %}
   {% assign seo_title = page.title | append: " " | append: site.title_separator | append: " " | append: site.title %}
 {% endif %}
 
@@ -95,6 +97,19 @@
       "url" : {{ seo_url | jsonify }},
       "jobTitle" : "Assistant Professor",
       "affiliation" : { "@type" : "CollegeOrUniversity", "name" : "Ahmedabad University" },
+      "knowsAbout" : ["Personal finance", "Financial regulation", "Personal finance regulation", "Mutual funds", "Corporate finance", "Corporate training"],
+      "alumniOf" : { "@type" : "CollegeOrUniversity", "name" : "Indian Institute of Management Bangalore" },
+      "hasCredential" : [{
+        "@type" : "EducationalOccupationalCredential",
+        "credentialCategory" : "degree",
+        "name" : "PhD in Finance and Accounting",
+        "recognizedBy" : { "@type" : "CollegeOrUniversity", "name" : "Indian Institute of Management Bangalore" }
+      }, {
+        "@type" : "EducationalOccupationalCredential",
+        "credentialCategory" : "Professional certification",
+        "name" : "Chartered Accountant",
+        "recognizedBy" : { "@type" : "Organization", "name" : "Institute of Chartered Accountants of India" }
+      }],
       "image" : {{ "profile.png" | prepend: "/images/" | prepend: seo_url | jsonify }},
       "sameAs" : {{ site.social.links | jsonify }}
     }
