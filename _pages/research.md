@@ -6,11 +6,9 @@ author_profile: true
 description: "Research by Sanchit Jain on mutual funds, business groups, regulatory design and computational text analysis in Indian finance: journal articles, teaching cases and working papers."
 ---
 
-I study how regulation and organizational structure shape the behavior of mutual funds, business groups, and investors in India, using quasi-experimental methods and large-scale text analysis. My work has three themes:
+I study how regulation and organizational structure shape the behavior of mutual funds, business groups and investors in India, using quasi-experimental methods and large-scale text analysis.
 
-- **Regulatory design and investor welfare:** how SEBI rules affect fund managers, distributors, and retail investors.
-- **Information transmission in organizational networks:** how financing decisions and disclosures spill over across affiliated firms.
-- **Computational text analysis in finance:** using language models to extract structure from news, legal judgments, and regulatory disclosures.
+One line of work asks how SEBI rules affect fund managers, distributors and retail investors. Another traces how financing decisions and disclosures spill over across firms in the same business group. I also use language models to extract structure from news, legal judgments and regulatory disclosures.
 
 {% include base_path %}
 

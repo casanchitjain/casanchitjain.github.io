@@ -62,7 +62,7 @@ redirect_from:
 </details>
 
 <details class="research-section" markdown="1">
-<summary>Real-World Impact</summary>
+<summary>Policy and financial education</summary>
 
 **Policy relevance of research**
 
@@ -73,8 +73,8 @@ redirect_from:
 **Financial education and mentoring**
 
 - Volunteer Financial Trainer for underprivileged mothers, Noor, a Teach for India project (2020–2022)
-- Financial Wellness Program Facilitator, Switzerland Consulate, Bangalore (Jan–Jun 2024) — pro-bono workshops for support staff — [Letter of appreciation](/files/letter-swiss-consulate-2024.pdf)
-- Personal Finance Training, Finance ke Funde Academy (2018–present) — pro-bono personal finance workshops
+- Financial Wellness Program Facilitator, Switzerland Consulate, Bangalore (Jan–Jun 2024), pro-bono workshops for support staff. [Letter of appreciation](/files/letter-swiss-consulate-2024.pdf)
+- Personal Finance Training, Finance ke Funde Academy (2018–present), pro-bono workshops
 - Mentoring and career counseling of CA students, Institute of Chartered Accountants of India (2017–present)
 - Mutual Funds Product Training Sessions, ICICI Prudential AMC (2017–2019)
 

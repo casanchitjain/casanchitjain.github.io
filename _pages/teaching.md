@@ -6,7 +6,7 @@ author_profile: true
 description: "Courses, teaching cases and teaching philosophy of Sanchit Jain, Assistant Professor of Finance at Ahmedabad University."
 ---
 
-I teach finance by simplifying complex ideas through storytelling, real-world analogies, and practical applications, connecting theory to current developments in markets and regulation. Classes use problem sets, short cases, data exercises, and discussion of current events. Drawing on my industry experience in asset and wealth management, and on AI tools such as ChatGPT and NotebookLM for analyzing large bodies of financial and legal text, I connect classroom concepts to real investment decisions.
+In my classes, students work through problem sets, short cases, data exercises and discussions of current events. I explain ideas with stories and real-world analogies, and link them to what is happening in markets and regulation. I also draw on my work in asset and wealth management, and use AI tools such as ChatGPT and NotebookLM to analyze large bodies of financial and legal text.
 
 ## Courses 
 
